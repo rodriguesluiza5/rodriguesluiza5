@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/capa.svg" width="100%" alt="Olá, eu sou a Luiza. Estudante de Análise e Desenvolvimento de Sistemas. Ilustração noturna de uma pessoa programando em frente à janela, com lua, araucárias, livros e chimarrão.">
+<img src="img/capa-noite.svg" width="100%" alt="Olá, eu sou a Luiza. Estudante de Análise e Desenvolvimento de Sistemas. Ilustração noturna de uma pessoa programando em frente à janela, com lua, araucárias, livros e chimarrão.">
 
 <img src="img/sobre.svg" width="100%" alt="Estudo Análise e Desenvolvimento de Sistemas, moro no Rio Grande do Sul, Brasil. Projetos: AXIS, APPROBO e Enfermagem.">
 
