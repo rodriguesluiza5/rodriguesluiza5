@@ -1,8 +1,6 @@
-# Olá, eu sou a Luiza 👋
+<img src="img/capa.svg" width="100%" alt="Olá, eu sou a Luiza. Estudo Análise e Desenvolvimento de Sistemas. Ilustração de um pôr do sol no Rio Grande do Sul, com araucárias, livros, chimarrão e um notebook com adesivos de HTML, CSS, JS e Python.">
 
-Estudo Análise e Desenvolvimento de Sistemas e moro no Rio Grande do Sul.
-
-## Projetos
-
-- **APPROBO:** plataforma de estudo para concursos públicos ([ver site](https://estudo-concursos-alpha.vercel.app))
-- **Estudo Enfermagem:** plataforma de estudo para o curso Técnico em Enfermagem ([ver site](https://estudo-enfermagem.vercel.app))
+<p>
+<a href="https://estudo-concursos-alpha.vercel.app"><img src="img/approbo.svg" width="49%" alt="APPROBO: trilha, questões e simulados para concursos públicos. Abrir o site."></a>
+<a href="https://estudo-enfermagem.vercel.app"><img src="img/enfermagem.svg" width="49%" alt="Estudo Enfermagem: questões, flashcards e cálculos para o curso técnico. Abrir o site."></a>
+</p>
