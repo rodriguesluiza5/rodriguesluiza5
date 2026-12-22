@@ -10,7 +10,7 @@
 
 <h2>Projetos</h2>
 
-<p><a href="https://axis.wescctech.com.br"><img src="img/axis.svg" width="98.5%" alt="AXIS: sistema de gestão de pessoas, ponto e escalas. Abrir o site."></a></p>
+<p><a href="https://axis.wescctech.com.br"><img src="img/axis-logo.svg" width="98.5%" alt="AXIS: sistema de gestão de pessoas, ponto e escalas. Abrir o site."></a></p>
 
 <a href="https://estudo-concursos-alpha.vercel.app"><img src="img/approbo.svg" width="49%" alt="APPROBO: trilha, questões e simulados para concursos públicos. Abrir o site."></a>
 <a href="https://estudo-enfermagem.vercel.app"><img src="img/enfermagem.svg" width="49%" alt="Estudo Enfermagem: questões, flashcards e cálculos para o curso técnico. Abrir o site."></a>
