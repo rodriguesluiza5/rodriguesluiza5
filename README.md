@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/capa-noite.svg" width="100%" alt="Olá, eu sou a Luiza. Estudante de Análise e Desenvolvimento de Sistemas. Ilustração noturna de uma pessoa programando em frente à janela, com lua, araucárias, livros e chimarrão.">
+<a href="https://luizarodrigues.app.br"><img src="img/capa-menina.svg" width="100%" alt="Olá, eu sou a Luiza. Estudante de Análise e Desenvolvimento de Sistemas. Ilustração noturna de uma menina de rabo de cavalo e fones programando em frente à janela, com lua, araucárias, livros e uma latinha de energético. Abrir o portfólio."></a>
 
 <img src="img/sobre.svg" width="100%" alt="Estudo Análise e Desenvolvimento de Sistemas, moro no Rio Grande do Sul, Brasil. Projetos: AXIS, APPROBO e Enfermagem.">
 
@@ -17,6 +17,7 @@
 
 <h2>Vamos conversar</h2>
 
+<a href="https://luizarodrigues.app.br"><img src="img/portfolio.svg" height="44" alt="Ver meu portfólio"></a>
 <a href="https://www.linkedin.com/in/rodriguesluiza5"><img src="img/linkedin.svg" height="44" alt="LinkedIn"></a>
 <a href="https://github.com/rodriguesluiza5?tab=repositories"><img src="img/repositorios.svg" height="44" alt="Repositórios"></a>
 
